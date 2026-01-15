@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Página Principal</title>
+
+<style>
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f0f4f8;
+    color: #1e293b;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 60px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header #usuario {
+    font-size: 20px;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+/* ===== NAV ===== */
+nav {
+    background: #1e293b;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #cbd5e1;
+    margin: 0 18px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ===== MAIN GRID ===== */
+main {
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+}
+
+/* ===== TARJETAS ===== */
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.card p, .card ul {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* ===== PLACEHOLDERS CON IMÁGENES ===== */
+.placeholder {
+    background: #e5e7eb;
+    border: 2px dashed #64748b;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #475569;
+    border-radius: 18px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.placeholder:hover {
+    background: #dbeafe;
+    transform: translateY(-4px);
+}
+
+/* ===== IMÁGENES DENTRO DEL PLACEHOLDER ===== */
+.placeholder img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.12);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Guía Interactiva de Visual Basic</h1>
+<p id="usuario"></p>
+</header>
+
+<nav>
+<a href="principal.html">Inicio</a>
+<a href="introduccion.html">Introducción</a>
+<a href="conceptos.html">Conceptos</a>
+<a href="entorno.html">Entorno</a>
+<a href="tipos_variables.html">Tipos de Variables</a>
+<a href="ejemplos.html">Ejemplos</a>
+<a href="juegos.html">Juegos</a>
+</nav>
+
+<main>
+
+<div class="card" style="grid-column: span 2;">
+<h2>Presentación del Proyecto</h2>
+<p>
+La presente guía interactiva ha sido diseñada como un recurso educativo
+digital que busca fortalecer el proceso de enseñanza y aprendizaje del
+lenguaje de programación Visual Basic en los estudiantes de segundo año
+de la especialidad de Informática.
+</p>
+<p>
+El proyecto integra contenidos teóricos, ejemplos prácticos, actividades
+guiadas, ejercicios propuestos y juegos educativos, permitiendo que el
+estudiante aprenda de forma progresiva, autónoma y dinámica.
+</p>
+<p>
+La utilización de esta guía promueve el uso responsable de la tecnología
+como herramienta pedagógica, facilitando la comprensión de conceptos
+fundamentales de programación.
+</p>
+</div>
+
+<div class="card">
+<h2>Justificación</h2>
+<p>
+El aprendizaje de la programación es fundamental en la formación de los
+estudiantes de Informática. Visual Basic, por su facilidad de uso y
+entorno gráfico, permite introducir al estudiante en la lógica de
+programación de manera clara y comprensible.
+</p>
+<p>
+Esta guía interactiva surge como respuesta a la necesidad de contar con
+material didáctico digital que refuerce los contenidos vistos en clase.
+</p>
+</div>
+
+<div class="card">
+<h2>Objetivo General</h2>
+<p>
+Diseñar y publicar una guía interactiva que facilite el aprendizaje del
+lenguaje de programación Visual Basic en estudiantes de segundo año de
+Informática.
+</p>
+</div>
+
+<div class="card">
+<h2>Objetivos Específicos</h2>
+<ul>
+<li>Explicar los fundamentos básicos de Visual Basic.</li>
+<li>Identificar el entorno de desarrollo Visual Studio.</li>
+<li>Aplicar estructuras básicas de programación.</li>
+<li>Desarrollar la lógica computacional.</li>
+<li>Motivar el aprendizaje mediante recursos interactivos.</li>
+</ul>
+</div>
+
+<!-- PLACEHOLDERS CON IMÁGENES DENTRO -->
+<div class="placeholder">
+<img src="imagen1.png" alt="Imagen educativa 1">
+</div>
+
+<div class="placeholder">
+<img src="imagen2.png" alt="Imagen educativa 2">
+</div>
+
+</main>
+
+<footer>
+<p>Proyecto de Grado – Informática</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

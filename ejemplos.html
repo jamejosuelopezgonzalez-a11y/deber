@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ejemplos Prácticos</title>
+
+<style>
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f0f4f8;
+    color: #1e293b;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 60px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* ===== NAV ===== */
+nav {
+    background: #1e293b;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #cbd5e1;
+    margin: 0 18px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ===== MAIN GRID ===== */
+main {
+    max-width: 1400px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+/* ===== TARJETAS ===== */
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+}
+
+.card h2 {
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* ===== PLACEHOLDERS PARA IMÁGENES ===== */
+.placeholder {
+    text-align: center;
+    font-weight: bold;
+    color: #475569;
+    border-radius: 18px;
+    transition: background 0.3s, transform 0.3s, border-color 0.3s;
+    padding: 10px;
+}
+
+.placeholder img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+.placeholder:hover {
+    transform: translateY(-4px);
+    background: #dbeafe;
+    border-color: #64748b;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.12);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Ejemplos Prácticos de Visual Basic</h1>
+<p>Aplicación de Variables y Lógica de Programación</p>
+</header>
+
+<nav>
+<a href="principal.html">Inicio</a>
+<a href="introduccion.html">Introducción</a>
+<a href="conceptos.html">Conceptos</a>
+<a href="entorno.html">Entorno</a>
+<a href="tipos_variables.html">Tipos de Variables</a>
+<a href="ejemplos.html">Ejemplos</a>
+<a href="juegos.html">Juegos</a>
+</nav>
+
+<main>
+
+<div class="card" style="grid-column: span 2;">
+<h2>Importancia de los Ejemplos</h2>
+<p>
+Los ejemplos prácticos permiten a los estudiantes comprender cómo funcionan
+los conceptos teóricos dentro de un programa real. A través de ejemplos,
+el estudiante puede observar la aplicación directa de las variables, los
+operadores y las estructuras básicas de Visual Basic.
+</p>
+<p>
+Estos ejemplos están diseñados para fortalecer la lógica de programación y
+desarrollar la capacidad de análisis en la resolución de problemas.
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen20.png" alt="Importancia de los Ejemplos">
+</div>
+
+<div class="card">
+<h2>Ejemplo 1: Almacenamiento de Datos</h2>
+<p>
+En este ejemplo se demuestra cómo almacenar datos ingresados por el usuario
+utilizando variables.
+</p>
+<p>
+Dim nombre As String<br>
+Dim edad As Integer<br><br>
+nombre = "Ana"<br>
+edad = 17
+</p>
+<p>
+Las variables permiten guardar la información del usuario para su posterior
+uso dentro del programa.
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen21.webp" alt="Ejemplo 1">
+</div>
+
+<div class="card" style="grid-column: span 2;">
+<h2>Ejemplo 2: Operaciones Matemáticas</h2>
+<p>
+Las variables permiten realizar cálculos matemáticos dentro de un programa.
+</p>
+<p>
+Dim numero1 As Integer<br>
+Dim numero2 As Integer<br>
+Dim resultado As Integer<br><br>
+numero1 = 8<br>
+numero2 = 12<br>
+resultado = numero1 + numero2
+</p>
+<p>
+El resultado se obtiene a partir de la suma de dos valores almacenados en
+variables.
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen22.webp" alt="Ejemplo 2">
+</div>
+
+<div class="card">
+<h2>Ejemplo 3: Uso de Condicionales con Variables</h2>
+<p>
+Las estructuras condicionales permiten tomar decisiones dentro de un programa.
+</p>
+<p>
+Dim edad As Integer<br>
+edad = 20<br><br>
+If edad >= 18 Then<br>
+&nbsp;&nbsp;MsgBox("Es mayor de edad")<br>
+Else<br>
+&nbsp;&nbsp;MsgBox("Es menor de edad")<br>
+End If
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen23.png" alt="Ejemplo 3">
+</div>
+
+<div class="card" style="grid-column: span 2;">
+<h2>Ejemplo 4: Cálculo de Promedio</h2>
+<p>
+Este ejemplo utiliza varias variables para calcular el promedio de notas.
+</p>
+<p>
+Dim nota1 As Double<br>
+Dim nota2 As Double<br>
+Dim nota3 As Double<br>
+Dim promedio As Double<br><br>
+nota1 = 8.5<br>
+nota2 = 9.2<br>
+nota3 = 7.8<br>
+promedio = (nota1 + nota2 + nota3) / 3
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen24.webp" alt="Ejemplo 4">
+</div>
+
+</main>
+
+<footer>
+<p>Guía Interactiva de Visual Basic – Proyecto Educativo</p>
+</footer>
+
+</body>
+</html>
+
+
+
+
+

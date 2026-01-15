@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Conceptos Básicos</title>
+
+<style>
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f0f4f8;
+    color: #1e293b;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 60px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 0;
+}
+
+/* ===== NAV ===== */
+nav {
+    background: #1e293b;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #cbd5e1;
+    margin: 0 18px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ===== MAIN GRID ===== */
+main {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 30px;
+}
+
+/* ===== TARJETAS ===== */
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.card p, .card ul {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* ===== PLACEHOLDERS AJUSTADOS A IMAGEN ===== */
+.placeholder {
+    text-align: center;
+    font-weight: bold;
+    color: #475569;
+    border-radius: 18px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.placeholder img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+.placeholder:hover {
+    transform: translateY(-4px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.12);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Conceptos Básicos de Visual Basic</h1>
+</header>
+
+<nav>
+<a href="principal.html">Inicio</a>
+<a href="introduccion.html">Introducción</a>
+<a href="conceptos.html">Conceptos</a>
+<a href="entorno.html">Entorno</a>
+<a href="tipos_variables.html">Tipos de Variables</a>
+<a href="ejemplos.html">Ejemplos</a>
+<a href="juegos.html">Juegos</a>
+</nav>
+
+<main>
+
+<div class="card">
+<h2>Variables</h2>
+<p>
+Una variable es un espacio en memoria que se utiliza para almacenar datos
+que pueden cambiar durante la ejecución del programa.  
+Se pueden inicializar con valores predeterminados y se puede actualizar su contenido en cualquier momento del programa.
+</p>
+<p>
+Por ejemplo, en Visual Basic se puede declarar una variable de la siguiente manera:
+<br>
+Dim edad As Integer
+<br>
+edad = 18
+</p>
+</div>
+
+<div class="card">
+<h2>Tipos de Datos</h2>
+<p>
+Los tipos de datos determinan el tipo de información que una variable puede
+almacenar. Elegir correctamente el tipo de datos ayuda a optimizar el uso de memoria y evita errores en cálculos.
+</p>
+<ul>
+<li><b>Integer:</b> números enteros</li>
+<li><b>Double:</b> números decimales</li>
+<li><b>String:</b> texto</li>
+<li><b>Boolean:</b> verdadero o falso</li>
+<li><b>Date:</b> fechas y horas</li>
+<li><b>Object:</b> objetos y controles</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Operadores</h2>
+<p>
+Los operadores permiten realizar operaciones matemáticas y lógicas dentro
+del programa. Se dividen en varias categorías:
+</p>
+<ul>
+<li>Aritméticos: +, -, *, /</li>
+<li>Relacionales: =, <>, >, <, >=, <=</li>
+<li>Lógicos: And, Or, Not</li>
+<li>Concatenación: &</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Estructuras de Control</h2>
+<p>
+Las estructuras de control permiten dirigir el flujo del programa mediante
+condiciones y bucles. Ejemplos:
+</p>
+<ul>
+<li>If...Then...Else</li>
+<li>Select Case</li>
+<li>For...Next</li>
+<li>While...End While</li>
+</ul>
+<p>Estas estructuras son esenciales para crear programas funcionales y adaptativos.</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen7.jpg" alt="Ejemplo de variables en Visual Basic">
+</div>
+<div class="placeholder">
+    <img src="imagen8.jpg" alt="Tipos de datos en Visual Basic">
+</div>
+
+</main>
+
+<footer>
+<p>Guía Interactiva de Visual Basic – Proyecto Educativo</p>
+</footer>
+
+</body>
+</html>
+

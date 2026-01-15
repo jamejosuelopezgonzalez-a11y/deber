@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tipos de Variables</title>
+
+<style>
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f0f4f8;
+    color: #1e293b;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 60px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* ===== NAV ===== */
+nav {
+    background: #1e293b;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #cbd5e1;
+    margin: 0 18px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* ===== MAIN GRID ===== */
+main {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+/* ===== TARJETAS ===== */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.card p, .card ul {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* ===== PLACEHOLDERS PARA IMÁGENES ===== */
+.placeholder {
+    text-align: center;
+    font-weight: bold;
+    color: #475569;
+    border-radius: 15px;
+    transition: background 0.3s, transform 0.3s;
+    padding: 10px;
+}
+
+.placeholder img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+.placeholder:hover {
+    transform: translateY(-4px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Tipos de Variables en Visual Basic</h1>
+<p>Comprensión y Uso Correcto de los Datos</p>
+</header>
+
+<nav>
+<a href="principal.html">Inicio</a>
+<a href="introduccion.html">Introducción</a>
+<a href="conceptos.html">Conceptos</a>
+<a href="entorno.html">Entorno</a>
+<a href="tipos_variables.html">Tipos de Variables</a>
+<a href="ejemplos.html">Ejemplos</a>
+<a href="juegos.html">Juegos</a>
+</nav>
+
+<main>
+
+<div class="card">
+<h2>Importancia de los Tipos de Variables</h2>
+<p>
+En Visual Basic, los tipos de variables cumplen un papel fundamental dentro
+del desarrollo de programas, ya que permiten definir el tipo de información
+que se almacenará en la memoria del computador. El uso correcto de los tipos
+de variables ayuda a evitar errores, mejora el rendimiento del programa y
+facilita la comprensión del código.
+</p>
+<p>
+Cuando un estudiante comprende los diferentes tipos de variables, puede
+desarrollar aplicaciones más organizadas, eficientes y fáciles de mantener.
+Además, permite trabajar con datos reales de manera adecuada según su
+naturaleza.
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen11.jpg" alt="Tipos de Variables">
+</div>
+
+<div class="card">
+<h2>Variables de Tipo Integer</h2>
+<p>
+Las variables de tipo Integer se utilizan para almacenar números enteros,
+es decir, valores numéricos que no contienen decimales. Este tipo de variable
+es ampliamente utilizado en programas que requieren contar elementos,
+manejar edades, cantidades, puntajes o valores discretos.
+</p>
+<p>
+Ejemplo de declaración:
+<br>
+Dim cantidad As Integer<br>
+cantidad = 30
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen12.png" alt="Variable Integer">
+</div>
+
+<div class="card">
+<h2>Variables de Tipo Double</h2>
+<p>
+Las variables de tipo Double permiten almacenar números con decimales.
+Este tipo de variable es especialmente útil cuando se realizan cálculos
+matemáticos más precisos, como promedios, precios o porcentajes.
+</p>
+<p>
+Ejemplo de declaración:
+<br>
+Dim promedio As Double<br>
+promedio = 8.75
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen13.png" alt="Variable Double">
+</div>
+
+<div class="card">
+<h2>Variables de Tipo String</h2>
+<p>
+El tipo String se utiliza para almacenar texto, como nombres, mensajes,
+descripciones o cualquier cadena de caracteres. Este tipo de variable es
+esencial para la interacción con el usuario.
+</p>
+<p>
+Ejemplo de declaración:
+<br>
+Dim nombre As String<br>
+nombre = "Bienvenido a Visual Basic"
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen15.jpg" alt="Variable String">
+</div>
+
+<div class="card">
+<h2>Variables de Tipo Boolean</h2>
+<p>
+Las variables de tipo Boolean almacenan valores lógicos: Verdadero (True) o Falso (False). Este tipo de variable es muy importante para la toma de decisiones dentro de un programa.
+</p>
+<p>
+Ejemplo de declaración:
+<br>
+Dim activo As Boolean<br>
+activo = True
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen18.png" alt="Variable Boolean">
+</div>
+
+<div class="card">
+<h2>Uso Correcto de los Tipos de Variables</h2>
+<p>
+Seleccionar el tipo de variable adecuado es una buena práctica de programación. Utilizar el tipo correcto permite que el programa sea más ordenado, eficiente y fácil de entender.
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="19.png" alt="Uso Correcto de Variables">
+</div>
+
+</main>
+
+<footer>
+<p>Guía Interactiva de Visual Basic – Proyecto Educativo</p>
+</footer>
+
+</body>
+</html>
+

@@ -1,0 +1,182 @@
+/* RESET GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FONDO GENERAL */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0f4c81, #1e90ff);
+    min-height: 100vh;
+    color: #333;
+}
+
+/* CONTENEDOR GENERAL */
+main {
+    background: #f9f9f9;
+    margin: 30px auto;
+    padding: 30px;
+    max-width: 1100px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    animation: aparecer 0.8s ease;
+}
+
+/* ================= LOGIN ================= */
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    padding: 45px;
+    width: 380px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+    animation: aparecer 1s ease;
+}
+
+.login-box h1 {
+    color: #1e90ff;
+    margin-bottom: 15px;
+}
+
+.login-box p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #1e90ff, #005bbb);
+    color: white;
+    font-size: 17px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    transform: scale(1.05);
+}
+
+/* ================= BIENVENIDA ================= */
+.bienvenida-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.bienvenida-body h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.bienvenida-body p {
+    font-size: 18px;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: linear-gradient(135deg, #003f7f, #1e90ff);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+/* ================= NAV ================= */
+nav {
+    background: #002b55;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00c6ff;
+}
+
+/* ================= SECCIONES ================= */
+section {
+    margin-bottom: 35px;
+}
+
+section h2 {
+    color: #1e90ff;
+    margin-bottom: 12px;
+}
+
+section p, li {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* ================= TARJETAS ================= */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    margin-bottom: 25px;
+}
+
+/* ================= ESPACIOS IMAGEN / VIDEO ================= */
+.placeholder {
+    background: linear-gradient(135deg, #d9e9ff, #b3d9ff);
+    padding: 60px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 18px;
+    color: #003f7f;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #002b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ================= ANIMACIÓN ================= */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+

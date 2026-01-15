@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Introducción</title>
+
+<style>
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f0f4f8;
+    color: #1e293b;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 60px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 0;
+}
+
+/* ===== NAV ===== */
+nav {
+    background: #1e293b;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #cbd5e1;
+    margin: 0 18px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ===== MAIN GRID ===== */
+main {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 30px;
+}
+
+/* ===== TARJETAS ===== */
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.card p, .card ul {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* ===== PLACEHOLDERS CON IMÁGENES ===== */
+.placeholder {
+    background: #e5e7eb;
+    border: 2px dashed #64748b;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #475569;
+    border-radius: 18px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.placeholder:hover {
+    background: #dbeafe;
+    transform: translateY(-4px);
+}
+
+.placeholder img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.12);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Introducción a Visual Basic</h1>
+</header>
+
+<nav>
+<a href="principal.html">Inicio</a>
+<a href="introduccion.html">Introducción</a>
+<a href="conceptos.html">Conceptos</a>
+<a href="entorno.html">Entorno</a>
+<a href="tipos_variables.html">Tipos de Variables</a>
+<a href="ejemplos.html">Ejemplos</a>
+<a href="juegos.html">Juegos</a>
+</nav>
+
+<main>
+
+<div class="card">
+<h2>¿Qué es Visual Basic?</h2>
+<p>
+Visual Basic es un lenguaje de programación desarrollado por Microsoft,
+orientado a eventos y enfocado en la creación de aplicaciones de escritorio
+con interfaces gráficas.
+</p>
+<p>
+Permite que los estudiantes comprendan de manera sencilla los principios
+de la programación, tales como variables, condicionales, bucles y eventos.
+</p>
+<p>
+Su sintaxis clara y el uso de formularios visuales lo hacen ideal para
+aprender programación básica.
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen3.jpg" alt="Imagen sobre Visual Basic">
+</div>
+
+<div class="card">
+<h2>Beneficios de Aprender Visual Basic</h2>
+<ul>
+<li>Desarrolla pensamiento lógico y resolución de problemas.</li>
+<li>Fomenta la creatividad y el diseño de interfaces visuales.</li>
+<li>Permite comprender conceptos de programación estructurada y orientada a eventos.</li>
+<li>Proporciona experiencia práctica con un entorno de desarrollo profesional.</li>
+<li>Facilita la creación de programas funcionales rápidamente.</li>
+</ul>
+</div>
+
+<div class="placeholder">
+    <img src="imagen4.webp" alt="Beneficios de Visual Basic">
+</div>
+
+<div class="card">
+<h2>Aplicaciones Comunes</h2>
+<p>
+Visual Basic se utiliza principalmente en aplicaciones de escritorio como
+programas de gestión, calculadoras, sistemas escolares, y formularios de
+entrada de datos. También permite integrar bases de datos y controles de
+usuario avanzados.
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen5.webp" alt="Aplicaciones Visual Basic">
+</div>
+
+<div class="card">
+<h2>Contribución al Aprendizaje</h2>
+<p>
+Aprender Visual Basic contribuye al desarrollo del pensamiento lógico,
+la capacidad de análisis, y la comprensión de la programación orientada
+a eventos. Además, prepara al estudiante para aprender otros lenguajes
+más complejos en el futuro.
+</p>
+<p>
+La práctica constante con ejemplos y ejercicios fortalece la habilidad
+para crear aplicaciones completas y funcionales.
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen6.jpg" alt="Contribución al aprendizaje">
+</div>
+
+</main>
+
+<footer>
+<p>Guía Interactiva de Visual Basic – Proyecto Educativo</p>
+</footer>
+
+</body>
+</html>
+
+

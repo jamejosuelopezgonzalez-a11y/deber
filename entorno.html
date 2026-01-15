@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Entorno de Desarrollo</title>
+
+<style>
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f0f4f8;
+    color: #1e293b;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 60px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 0;
+}
+
+/* ===== NAV ===== */
+nav {
+    background: #1e293b;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #cbd5e1;
+    margin: 0 18px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ===== MAIN GRID ===== */
+main {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    align-items: start;
+}
+
+/* ===== TARJETAS ===== */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+.card p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* ===== PLACEHOLDERS PARA IMÁGENES Y VIDEOS ===== */
+.placeholder {
+    text-align: center;
+    font-weight: bold;
+    color: #475569;
+    border-radius: 18px;
+    transition: background 0.3s, transform 0.3s;
+    padding: 0;
+}
+
+.placeholder img,
+.placeholder video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+.placeholder:hover {
+    transform: translateY(-4px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Entorno de Desarrollo Visual Studio</h1>
+</header>
+
+<nav>
+<a href="principal.html">Inicio</a>
+<a href="introduccion.html">Introducción</a>
+<a href="conceptos.html">Conceptos</a>
+<a href="entorno.html">Entorno</a>
+<a href="tipos_variables.html">Tipos de Variables</a>
+<a href="ejemplos.html">Ejemplos</a>
+<a href="juegos.html">Juegos</a>
+</nav>
+
+<main>
+
+<div class="card" style="grid-column: span 2;">
+<p>
+Visual Studio es el entorno de desarrollo integrado utilizado para crear
+aplicaciones en Visual Basic.
+</p>
+<p>
+Este entorno permite diseñar formularios, agregar controles, escribir
+código y ejecutar aplicaciones de forma sencilla.
+</p>
+<p>
+El uso correcto del entorno facilita el aprendizaje y mejora la
+productividad del estudiante.
+</p>
+</div>
+
+<div class="placeholder">
+    <img src="imagen9.png" alt="Interfaz Visual Studio">
+</div>
+
+<div class="placeholder">
+    <img src="imagen10.jpg" alt="Formulario en Visual Studio">
+</div>
+
+<div class="placeholder">
+    <video controls>
+        <source src="video1.mp4" type="video/mp4">
+        Tu navegador no soporta reproducción de video.
+    </video>
+</div>
+
+</main>
+
+<footer>
+<p>Guía Interactiva de Visual Basic – Proyecto Educativo</p>
+</footer>
+
+</body>
+</html>
+
